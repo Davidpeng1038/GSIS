@@ -1,0 +1,24 @@
+﻿area,rail_type,n,r2,mape,mape0,bias,mae_red,rho,fail
+Banqiao,TRA–metro,27964,-1.318,46.147,38.808,-38.883,53.96,0.616,True
+Central Park,Metro-only,3293,0.32,15.22,45.93,2.985,-0.099,0.692,False
+Daan Forest Park,Metro-only,5450,-0.969,40.78,65.531,-32.967,46.591,0.597,True
+Fu Jen University,Metro-only,31108,-2.016,42.83,25.498,-41.655,61.378,0.627,True
+Gangshan,TRA–metro,2416,-0.033,48.318,114.766,47.786,59.554,0.847,True
+Hsinchu,TRA-only,29802,0.164,22.692,40.281,-15.225,14.086,0.793,False
+Hualien,TRA-only,1106,-0.327,24.496,62.391,20.613,22.129,0.661,True
+Kaohsiung,TRA–metro,16485,0.713,17.129,65.707,8.918,4.116,0.852,False
+Keelung,TRA-only,298,-0.464,29.378,43.575,-27.935,47.767,0.767,True
+Miaoli,TRA-only,623,-3.718,57.131,81.69,57.084,68.393,0.751,True
+Nangang,TRA–metro,5450,-0.699,39.812,49.446,37.766,38.778,0.614,True
+Pingtung,TRA-only,4772,-1.103,62.36,141.823,62.136,66.061,0.851,True
+Songshan,TRA–metro,2505,-0.206,30.598,59.43,-18.794,20.869,0.687,True
+Songzhu,TRA–metro,46343,0.529,15.912,52.144,-2.996,-0.448,0.809,False
+Taichung,TRA–metro,12138,0.55,18.984,60.304,16.927,31.381,0.874,False
+Tainan,TRA-only,4725,0.564,23.328,51.565,20.214,35.119,0.898,False
+Taipei,TRA–metro,4330,-0.431,28.965,60.155,-15.227,19.557,0.315,True
+Taitung,TRA-only,1447,-2.086,55.037,112.853,54.333,50.065,0.708,True
+Taoyuan,Metro-only,38597,0.529,18.098,52.244,-6.358,6.623,0.84,False
+Wenxin Forest Park,Metro-only,27417,0.26,22.305,44.181,-14.723,26.576,0.81,False
+Yilan,TRA-only,2484,0.273,26.962,67.316,22.483,24.256,0.728,False
+Yingge,TRA-only,7156,-3.096,57.775,48.346,57.75,77.55,0.78,True
+Zuoying,TRA–metro,20120,0.622,18.907,69.885,8.8,2.66,0.813,False

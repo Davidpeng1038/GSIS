@@ -1,0 +1,14 @@
+﻿Statistic,Exclusive 500 m,Exclusive 800 m,Main (overlapping 10 km)
+Station areas evaluated (transactions),"15 (13,386)","21 (48,694)","23 (296,029)"
+Transactions in modal district (%),96.1,96.9,99.5
+Price variance explained by station area (%),68.0,64.1,58.9
+Adj. R²: rail-type intercepts,0.286,0.211,0.255
+Adj. R²: county FE,0.755,0.705,0.689
+Adj. R²: district FE,0.839,0.788,0.749
+Adj. R²: station-area FE (M1),0.839,0.789,0.749
+Rail-type slopes (M2): random partitions with higher BIC (%),91.7,79.0,20.8
+"OOS MAPE, M2 / M3 (%)",19.1 / 19.6,17.9 / 18.3,20.0 / 19.5
+LOSAO failures,7 / 15,11 / 21,13 / 23
+Failing areas under- / over-predicted,7 / 0,10 / 1,6 / 7
+Mean LOSAO R²,-0.84,-0.81,-0.52
+MAE reduction after level correction (%; mean of station areas),31.0,33.3,33.8

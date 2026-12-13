@@ -1,0 +1,9 @@
+﻿Model,Spatial unit,"Main: Adj. R² (N = 296,029)",Main: ΔBIC vs M1,Main: OOS MAPE (%),"500 m: Adj. R² (N = 13,386; 15 areas)",500 m: ΔBIC vs M1,500 m: OOS MAPE (%)
+M0 Pooled,None,0.22,335266,68.4,0.26,20263.0,46.8
+Rail-type intercepts,Rail type (3),0.255,321683,53.6,0.286,19795.0,45.9
+M1′ County,County (13),0.689,63483,21.8,0.755,5515.0,25.1
+M1″ District,District (68),0.749,-187,20.0,0.839,10.0,19.7
+M1 Station area,Station area (23),0.749,0,20.0,0.839,0.0,19.7
+M2 Type slopes,M1 + slopes by rail type,0.75,-1571,20.0,0.845,-478.0,19.1
+M3 Station slopes,M1 + slopes by station,0.767,-21783,19.5,0.855,-977.0,19.6
+Village (reference),Village (980),0.828,-100309,18.6,0.851,-660.0,19.3

@@ -1,0 +1,6 @@
+﻿Partition,Groups,Intercepts: adj. R²,% random below
+Rail type,9/9/5,0.255,50.9
+Ridership tiers (A18 low),8/8/7,0.286,76.2
+Ridership tiers (A18 mid),8/8/7,0.256,52.3
+Geographic k-means (hub coordinates),11/7/5,0.437,99.5
+County (13 groups),13,0.689,99.3

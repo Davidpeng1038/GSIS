@@ -1,0 +1,11 @@
+﻿sample,test,F,df
+main,Station areas given county,558.7,10
+main,Station areas given district,134.8,7
+main,Districts given station areas,272.5,52
+main,Counties (M1′ vs M0),1836.6,12
+main,Station areas (M1 vs M0),2112.0,22
+500 m,Station areas given county,165.2,6
+500 m,Station areas given district,0.1,1
+500 m,Districts given station areas,10.1,3
+500 m,Counties (M1′ vs M0),258.0,8
+500 m,Station areas (M1 vs M0),540.4,14

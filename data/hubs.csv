@@ -1,0 +1,24 @@
+area,raw_station_name,city,district,rail_type,lat,lon,region,hsr_adjacent,tra_station,metro_station
+Taipei,Taipei Station,Taipei City,Zhongzheng,TRA–metro,25.0478,121.5172,North,1,Taipei,Taipei Main Station
+Nangang,Nangang Station,Taipei City,Nangang,TRA–metro,25.0523,121.6065,North,1,Nangang,Nangang
+Banqiao,Banqiao Station,New Taipei City,Banqiao,TRA–metro,25.0143,121.4637,North,1,Banqiao,Banqiao
+Taichung,Taichung Station,Taichung City,Wuri,TRA–metro,24.1091,120.6150,Central,1,Xinwuri,Taichung MRT Green Line (119)
+Zuoying,Zuoying Station,Kaohsiung City,Zuoying,TRA–metro,22.6870,120.3076,South,1,Xinzuoying,Zuoying
+Songshan,Songshan Station,Taipei City,Songshan,TRA–metro,25.0493,121.5778,North,0,Songshan,Songshan
+Songzhu,Songzhu Station,Taichung City,Beitun,TRA–metro,24.1801,120.7019,Central,0,Songzhu,Songzhu
+Kaohsiung,Kaohsiung Station,Kaohsiung City,Sanmin,TRA–metro,22.6394,120.3028,South,0,Kaohsiung,Kaohsiung Main Station
+Gangshan,Gangshan Station,Kaohsiung City,Gangshan,TRA–metro,22.7927,120.3008,South,0,Gangshan,Gangshan (RK1)
+Hsinchu,Hsinchu Station,Hsinchu County,Zhubei City,TRA-only,24.8071,121.0393,North,1,Liujia,
+Miaoli,Miaoli Station,Miaoli County,Houlong Township,TRA-only,24.6013,120.8236,Central,1,Fengfu,
+Tainan,Tainan Station,Tainan City,Guiren District,TRA-only,22.9236,120.2861,South,1,Shalun,
+Keelung,Keelung Station,Keelung City,Ren'ai,TRA-only,25.1316,121.7384,North,0,Keelung,
+Yilan,Yilan Station,Yilan County,Yilan City,TRA-only,24.7546,121.7581,East,0,Yilan,
+Hualien,Hualien Station,Hualien County,Hualien City,TRA-only,23.9929,121.6011,East,0,Hualien,
+Taitung,Taitung Station,Taitung County,Taitung City,TRA-only,22.7933,121.1231,East,0,Taitung,
+Pingtung,Pingtung Station,Pingtung County,Pingtung City,TRA-only,22.6689,120.4860,South,0,Pingtung,
+Yingge,Yingge Station,New Taipei City,Yingge,TRA-only,24.9545,121.3542,North,0,Yingge,
+Taoyuan,Taoyuan Station,Taoyuan City,Zhongli,Metro-only,25.0132,121.2149,North,1,,Airport MRT A18
+Fu Jen University,Fu Jen University Station,New Taipei City,Xinzhuang,Metro-only,25.0328,121.4359,North,0,,Fu Jen University (O19)
+Daan Forest Park,Daan Forest Park Station,Taipei City,Da'an,Metro-only,25.0331,121.5353,North,0,,Daan Forest Park (R06)
+Wenxin Forest Park,Wenxin Forest Park Station,Taichung City,Nantun,Metro-only,24.1455,120.6468,Central,0,,Wenxin Forest Park (Green Line)
+Central Park,Central Park Station,Kaohsiung City,Qianjin,Metro-only,22.6249,120.3014,South,0,,Central Park (R9)

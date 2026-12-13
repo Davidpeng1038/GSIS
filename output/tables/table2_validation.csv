@@ -1,0 +1,9 @@
+﻿Validation design,R²,MAPE (%)
+Random five-fold (transaction),0.87,13.7
+Location-grouped five-fold (building/address),0.85,14.4
+Spatial-block five-fold (≈1 km grid),0.81,16.5
+Temporal holdout (period),0.8,17.1
+"Rolling origin (period; quarterly, expanding window)",0.86,14.4
+Leave-one-city-out (county/city),-0.18,28.7
+Leave-one-station-area-out (station district),0.38,26.5
+Leave-one-station-area-out + future period (station district × period),0.23,28.6

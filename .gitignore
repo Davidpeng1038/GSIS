@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Prepared-sample cache (rebuilt automatically by run_all.py; >100 MB)
+output/cache/*
+!output/cache/.gitkeep
