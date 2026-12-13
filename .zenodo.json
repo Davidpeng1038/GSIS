@@ -1,0 +1,13 @@
+{
+  "title": "Replication code: Governance-Scale Validation of TOD Value Capture (Taiwan)",
+  "description": "Replication code, data and outputs for the figure and tables of the main text (hedonic submarket tests, governance-scale LOSAO validation, walking-scale evidence, residual value simulation and policy implications) on transit-oriented development value capture in Taiwan.",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "transit-oriented development",
+    "value capture",
+    "hedonic pricing",
+    "Taiwan",
+    "replication"
+  ]
+}
